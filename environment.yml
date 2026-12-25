@@ -1,0 +1,18 @@
+name: mlclim
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.5.5
+  - pandas=3.1.2
+  - pyarrow=26.0.1
+  - scipy=1.18.1
+  - scikit-learn=1.10.0
+  - lightgbm=4.7.0
+  - statsmodels=0.15.0
+  - matplotlib=3.11.2
+  - geopandas=1.2.1
+  - jupyterlab=4.7.0
+  - nbconvert=7.18.0
+  - ipykernel=7.4.0
+  - pyogrio=0.13.0

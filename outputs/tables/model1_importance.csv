@@ -1,0 +1,5 @@
+group,importance,sd
+Daily and 5-day extremes,0.01047,0.00013
+Temperature and season,0.00758,0.00012
+Monthly amount,0.00657,8e-05
+Antecedent wetness,0.00214,2e-05

@@ -1,0 +1,7 @@
+group,mean,std
+"Population 1990, area, metro status",0.05133,0.01362
+State,0.0147,0.0043
+Flood exposure,0.00523,0.00314
+Population decline,0.00273,0.00149
+Income and education 1990,0.00264,0.00218
+Weather-implied propensity,0.00218,0.00151

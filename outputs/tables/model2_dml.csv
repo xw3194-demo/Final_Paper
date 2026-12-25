@@ -1,0 +1,9 @@
+cross-fitting,controls,theta_pp,se_pp,ci_lo_pp,ci_hi_pp,p_value,theta_min_pp,theta_max_pp,auc_outcome,auc_shrinking,resid_var_share
+random folds (main),State,-13.7505,2.8488,-19.4784,-8.0226,0.0,-14.1151,-12.9462,0.7017,0.7834,0.8278
+random folds (main),State + flood measures,-10.0276,2.3788,-14.8104,-5.2448,0.0001,-10.6079,-9.1747,0.7414,0.8177,0.7815
+random folds (main),State + 1990 characteristics,-5.237,1.9188,-9.095,-1.3789,0.0088,-5.6784,-4.8905,0.8161,0.8498,0.7109
+random folds (main),All controls,-4.9903,1.5988,-8.205,-1.7757,0.003,-5.3145,-4.5909,0.829,0.86,0.6938
+spatial folds,State,-16.908,4.2604,-25.4741,-8.342,0.0002,-21.2366,-14.0762,0.6474,0.7221,0.9165
+spatial folds,State + flood measures,-13.4482,3.3392,-20.1622,-6.7343,0.0002,-16.521,-11.9093,0.6937,0.7522,0.8712
+spatial folds,State + 1990 characteristics,-7.1886,3.5665,-14.3596,-0.0176,0.0495,-10.5459,-3.8061,0.7884,0.7954,0.7861
+spatial folds,All controls,-6.961,2.5782,-12.1447,-1.7772,0.0095,-9.8105,-5.3176,0.8071,0.8076,0.7715

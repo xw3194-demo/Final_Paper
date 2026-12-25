@@ -1,0 +1,9 @@
+learner,added measure,delta_bss,bss_lo,bss_hi,min_assignment,max_assignment
+Logistic,Main propensity,0.0045,-0.0036,0.0137,0.0012,0.0064
+Logistic,Propensity without temperature,0.0133,-0.0007,0.0265,0.0078,0.0171
+Logistic,Observed flood-report frequency,0.0004,-0.0042,0.0056,-0.0013,0.0019
+Logistic,FEMA exposure share,0.0288,0.0124,0.0453,0.0272,0.0304
+Boosted trees,Main propensity,0.0066,-0.0032,0.0181,0.0035,0.0108
+Boosted trees,Propensity without temperature,0.0081,-0.0033,0.0206,0.0055,0.0133
+Boosted trees,Observed flood-report frequency,-0.0034,-0.0107,0.0031,-0.0048,-0.0018
+Boosted trees,FEMA exposure share,0.0207,0.0059,0.0358,0.0175,0.0236

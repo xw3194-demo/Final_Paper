@@ -1,0 +1,15 @@
+,,pp_per_sd,ci_lo_pp,ci_hi_pp,p_value
+Weather-implied propensity,"baseline, no state effects",2.4526,-0.7931,5.6982,0.1352
+Weather-implied propensity,state effects + baseline,4.4463,1.3156,7.5769,0.0063
+Weather-implied propensity,"state effects + baseline, cubic population",4.4993,1.3833,7.6154,0.0056
+Propensity without temperature,"baseline, no state effects",4.0598,-0.0344,8.154,0.0519
+Propensity without temperature,state effects + baseline,8.1224,3.968,12.2767,0.0003
+Propensity without temperature,"state effects + baseline, cubic population",8.4693,4.3791,12.5594,0.0001
+"Observed flood-report frequency, 2007–2019","baseline, no state effects",2.7762,0.2905,5.2619,0.0294
+"Observed flood-report frequency, 2007–2019",state effects + baseline,2.5699,0.7766,4.3632,0.0059
+"Observed flood-report frequency, 2007–2019","state effects + baseline, cubic population",2.0002,0.2845,3.7159,0.0233
+FEMA exposure share (log),"baseline, no state effects",5.1792,2.8805,7.4779,0.0
+FEMA exposure share (log),state effects + baseline,5.1587,3.0785,7.2388,0.0
+FEMA exposure share (log),"state effects + baseline, cubic population",5.8666,3.9144,7.8188,0.0
+For comparison: 1990 population (log),"baseline, no state effects",12.6138,10.1185,15.1092,0.0
+For comparison: 1990 population (log),state effects + baseline,15.0085,12.6298,17.3872,0.0

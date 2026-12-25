@@ -1,0 +1,6 @@
+features,bss_mean,bss_sd
+Precipitation only,0.183,0.0171
+Precipitation + month,0.2036,0.023
+Precipitation + month + temperature departure,0.2011,0.0207
+Precipitation + month + mean temperature climate,0.2125,0.0212
+All features of the main model,0.2147,0.0213

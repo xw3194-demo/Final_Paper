@@ -1,0 +1,13 @@
+# raw NOAA downloads (about 700 MB): run scripts/00_download.sh
+data/raw/
+
+# large tables rebuilt by the notebooks
+data/processed/*.parquet
+
+# local files
+.ipynb_checkpoints/
+__pycache__/
+.claude/
+.DS_Store
+Thumbs.db
+~$*

@@ -1,0 +1,20 @@
+,theta_pp,se_pp,ci_lo_pp,ci_hi_pp,p_value,theta_min_pp,theta_max_pp,auc_outcome,auc_shrinking,resid_var_share
+"Main estimate (boosted trees, random folds)",-4.9903,1.5988,-8.205,-1.7757,0.003,-5.3145,-4.5909,0.829,0.86,0.6938
+Spatial folds,-6.961,2.5782,-12.1447,-1.7772,0.0095,-9.8105,-5.3176,0.8071,0.8076,0.7715
+"Spatial folds, state means removed from residuals",-6.9698,2.5184,-12.0333,-1.9063,0.008,-9.3242,-5.9611,0.8071,0.8076,0.7582
+Random forest,-5.9352,1.8734,-9.7019,-2.1685,0.0027,-6.1092,-5.7144,0.8106,0.8373,0.7516
+Logistic regression,-5.5257,1.5766,-8.6956,-2.3557,0.001,-5.7528,-5.1208,0.829,0.8242,0.7524
+Propensity without temperature,-4.8376,1.531,-7.9159,-1.7593,0.0027,-5.3376,-4.4484,0.8301,0.8579,0.6992
+Observed flood-report frequency instead of propensity,-5.6357,1.5878,-8.8282,-2.4432,0.0009,-6.0792,-5.1385,0.8271,0.8554,0.699
+Without exposure share,-4.4963,1.877,-8.2702,-0.7224,0.0205,-5.0332,-4.01,0.8199,0.8548,0.7021
+Without propensity,-5.6441,1.5789,-8.8186,-2.4696,0.0008,-6.0799,-5.2311,0.827,0.8554,0.7015
+1980 population instead of 1990,-5.5512,1.5786,-8.7251,-2.3772,0.001,-6.3091,-5.1789,0.8284,0.8568,0.7006
+1970 population instead of 1990,-6.0428,1.5896,-9.2388,-2.8468,0.0004,-6.683,-5.47,0.8282,0.8538,0.7087
+1950 population instead of 1990,-6.581,1.5832,-9.7643,-3.3978,0.0001,-7.2296,-5.9875,0.8269,0.8532,0.7134
+Only counties with predicted probability 0.05–0.95,-4.905,1.5813,-8.0845,-1.7255,0.0032,,,,,
+Doubly robust average gap for shrinking counties,-3.045,1.5687,-6.1991,0.1091,0.0581,,,,,
+Without state agencies filed as local,-5.2164,1.5548,-8.3425,-2.0902,0.0016,-5.6111,-4.7143,0.8292,0.86,0.6938
+"Including state agencies, without Iowa",-3.8273,2.4475,-8.7512,1.0965,0.1246,-4.5518,-3.1967,0.8331,0.858,0.6994
+"Including state agencies, without Kentucky",-5.3485,1.6994,-8.7672,-1.9298,0.0029,-6.1194,-4.6938,0.8367,0.8619,0.6902
+"OLS, state fixed effects, linear log population",-4.5051,1.663,-7.8487,-1.1615,0.0093,,,,,
+"OLS, state fixed effects, cubic log population",-6.4505,1.6038,-9.6751,-3.2258,0.0002,,,,,

@@ -1,0 +1,13 @@
+learner,features,bss_mean,bss_std,pr_auc_mean,pr_auc_std,roc_auc_mean,roc_auc_std
+Baseline,Base rate (reference),0.0,0.0,0.2433,0.0522,0.5,0.0
+Baseline,State base rate,0.0279,0.0498,0.3537,0.0721,0.6344,0.0408
+Logistic,Propensity and exposure only,0.0203,0.0327,0.3375,0.0754,0.5964,0.0424
+Boosted trees,Propensity and exposure only,0.0151,0.0227,0.3244,0.0681,0.5818,0.0392
+Logistic,State + 1990 characteristics,0.2373,0.0617,0.6014,0.0699,0.7901,0.0312
+Boosted trees,State + 1990 characteristics,0.2257,0.0609,0.5896,0.0699,0.788,0.0317
+Logistic,+ weather-implied propensity,0.241,0.0646,0.6065,0.0711,0.7915,0.0317
+Boosted trees,+ weather-implied propensity,0.2324,0.0639,0.5958,0.0686,0.7893,0.0334
+Logistic,+ flood exposure,0.27,0.0626,0.631,0.0702,0.8092,0.0275
+Boosted trees,+ flood exposure,0.2529,0.0628,0.6127,0.0649,0.8013,0.0291
+Logistic,+ population decline,0.2765,0.0613,0.6369,0.0712,0.8136,0.026
+Boosted trees,+ population decline,0.2623,0.0631,0.619,0.066,0.8056,0.0288

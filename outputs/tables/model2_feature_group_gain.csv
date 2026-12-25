@@ -1,0 +1,9 @@
+learner,from,to,delta_bss,bss_lo,bss_hi,min_assignment,max_assignment
+Logistic,State base rate,State + 1990 characteristics,0.2088,0.1645,0.2497,0.2067,0.2098
+Logistic,State + 1990 characteristics,+ weather-implied propensity,0.0045,-0.0036,0.0137,0.0012,0.0064
+Logistic,+ weather-implied propensity,+ flood exposure,0.0286,0.0125,0.0447,0.0263,0.0306
+Logistic,+ flood exposure,+ population decline,0.007,-0.0035,0.0167,0.0063,0.0084
+Boosted trees,State base rate,State + 1990 characteristics,0.1981,0.1558,0.2388,0.1968,0.2006
+Boosted trees,State + 1990 characteristics,+ weather-implied propensity,0.0066,-0.0032,0.0181,0.0035,0.0108
+Boosted trees,+ weather-implied propensity,+ flood exposure,0.0201,0.0067,0.0343,0.0166,0.0229
+Boosted trees,+ flood exposure,+ population decline,0.0101,0.0017,0.0185,0.0067,0.0121

@@ -1,0 +1,9 @@
+,all counties,within states
+"propensity, 2007–2019 only",0.91,0.861
+propensity without temperature,0.907,0.87
+observed flood-report frequency 2007–2019,0.444,0.323
+observed flood-report frequency 2020–2023,0.36,0.2
+FEMA inland-flood exposure share,0.101,0.06
+annual precipitation 1981–2019,0.701,0.607
+mean temperature 1981–2019,0.358,0.217
+population 2010,0.229,0.142

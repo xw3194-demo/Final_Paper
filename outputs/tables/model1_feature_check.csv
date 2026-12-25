@@ -1,0 +1,5 @@
+features,"BSS, years held out",sd ,"BSS, places held out",sd,gain lost when places are new,county-level rank corr. with population
+"Precipitation, temperature, month",0.2147,0.0213,0.219,0.027,-0.0043,0.1846
++ land area,0.2256,0.0241,0.2252,0.0265,0.0004,0.2462
++ rainfall climate (p99),0.2211,0.02,0.2162,0.0256,0.0049,0.1989
++ both,0.2338,0.0212,0.2231,0.0269,0.0106,0.2634

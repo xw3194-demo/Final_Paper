@@ -1,0 +1,10 @@
+model,brier_mean,brier_std,bss_mean,bss_std,pr_auc_mean,pr_auc_std,roc_auc_mean,roc_auc_std
+Base rate (reference),0.0788,0.0035,0.0,0.0,0.0862,0.0042,0.5,0.0
+Seasonal climatology,0.0771,0.0037,0.0219,0.0056,0.13,0.0063,0.6493,0.0216
+County × month climatology,0.0737,0.004,0.0654,0.0101,0.2289,0.0115,0.7247,0.0206
+Persistence,0.0756,0.0032,0.0403,0.0056,0.1358,0.0087,0.6002,0.008
+"Logistic, 1-day maximum",0.0707,0.0027,0.1027,0.0124,0.2846,0.0247,0.7628,0.0161
+"Logistic, all features",0.0641,0.0031,0.1866,0.0171,0.3988,0.0257,0.8353,0.0119
+Gradient-boosted trees,0.0619,0.0032,0.215,0.0215,0.4336,0.0275,0.8573,0.0119
+"Logistic, all features + county history",0.0586,0.0036,0.2571,0.0189,0.488,0.0202,0.8751,0.0097
+Boosted trees + county history,0.0568,0.0036,0.2797,0.0216,0.5152,0.0235,0.8888,0.0094
